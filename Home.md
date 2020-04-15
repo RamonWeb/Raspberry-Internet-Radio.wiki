@@ -163,13 +163,9 @@ Um den mpd und die Befehle, welcher mpc versteht, kennen zu lernen, kann man mit
 Grundsystem ist OK… Das wars fast ..
 
 So sieht mein Prototyp aus:
-!https://github.com/RamonWeb/Raspberry-Internet-Radio/photo_2020-04-11_12-33-37.jpg(Bild1)!
 
-!https://github.com/RamonWeb/Raspberry-Internet-Radio/photo_2020-04-15_12-45-41.jpg(Bild2)!
-
-!https://github.com/RamonWeb/Raspberry-Internet-Radio/photo_2020-04-15_12-46-09.jpg(Bild3)!
-
-
+![Bild1](https://github.com/RamonWeb/Raspberry-Internet-Radio/blob/master/photo_2020-04-15_12-45-41.jpg)
+![Bild2](https://github.com/RamonWeb/Raspberry-Internet-Radio/blob/master/photo_2020-04-15_12-46-09.jpg)
 
 Hardware bei dem Prototyp:
 
