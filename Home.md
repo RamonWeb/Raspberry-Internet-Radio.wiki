@@ -16,8 +16,9 @@ oder		https://www.raspberrypi.org/downloads/
 - wenn möglich kann man danach schon die config.txt  auf das verwendete DAC ändern
 
     [pi4]
+       
     dtoverlay=hifiberry-dacplus
-
+ 
 
 Für die Einrichtung ohne Monitor ist SSH zu aktivierten und das Netzwerk zu verbinden bzw WLAN aktivieren.
 
